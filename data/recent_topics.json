@@ -158,5 +158,9 @@
   {
     "niche_id": "history_mysteries_shorts",
     "topic": "In 1855, residents across thirty different English towns woke up to find a single, unbroken trail of hoofed footprints in the snow that stretched for nearly 100 miles, inexplicably walking straight over rooftops, vertical walls, and rivers in a single night."
+  },
+  {
+    "niche_id": "tech_explainers",
+    "topic": "Why modern AI models generate text at lightning speed by using a tiny drafting model to guess entire phrases ahead of time while the giant brain just double-checks the work."
   }
 ]
