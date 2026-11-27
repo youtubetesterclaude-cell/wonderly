@@ -259,6 +259,11 @@
       "timestamp": "2026-11-25T22:55:32.004259+00:00",
       "text": "Going with Quick Tech Explainers as a standard video -- score 0.50, roughly middle of the pack.",
       "niche_id": "tech_explainers"
+    },
+    {
+      "timestamp": "2026-11-27T22:28:25.432817+00:00",
+      "text": "Trying Quick Tech Explainers (Shorts) as a Short this run -- giving it a look regardless of past performance, just to keep the data fresh and make sure nothing gets written off too early.",
+      "niche_id": "tech_explainers_shorts"
     }
   ]
 }

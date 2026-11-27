@@ -162,5 +162,9 @@
   {
     "niche_id": "tech_explainers",
     "topic": "Why modern AI models generate text at lightning speed by using a tiny drafting model to guess entire phrases ahead of time while the giant brain just double-checks the work."
+  },
+  {
+    "niche_id": "tech_explainers_shorts",
+    "topic": "Modern digital video files almost never record full pictures\u2014they capture one real photograph every few seconds, and for every frame in between, your device only saves the specific pixels that moved."
   }
 ]
