@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:21:55.347449+00:00",
+  "generated_at": "2026-12-10T04:53:59.545828+00:00",
   "videos": [
     {
       "video_id": "BGB3Nsg2PQQ",
@@ -48,6 +48,11 @@
     }
   ],
   "narration": [
+    {
+      "timestamp": "2026-12-10T04:52:16.918984+00:00",
+      "text": "Trying Space & Astronomy Facts as a standard video this run -- giving it a look regardless of past performance, just to keep the data fresh and make sure nothing gets written off too early.",
+      "niche_id": "space_facts"
+    },
     {
       "timestamp": "2026-12-08T03:20:07.691760+00:00",
       "text": "Going with Space & Astronomy Facts as a standard video -- score 0.50, roughly middle of the pack.",
@@ -167,11 +172,6 @@
       "timestamp": "2026-10-23T18:04:58.033567+00:00",
       "text": "Going with Space & Astronomy Facts (Shorts) as a Short -- score 0.50, roughly middle of the pack.",
       "niche_id": "space_facts_shorts"
-    },
-    {
-      "timestamp": "2026-10-21T18:21:16.815203+00:00",
-      "text": "Going with History Mysteries as a standard video -- score 0.50, roughly middle of the pack.",
-      "niche_id": "history_mysteries"
     }
   ],
   "niche_summary": [
