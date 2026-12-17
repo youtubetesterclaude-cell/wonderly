@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:58:14.746938+00:00",
+  "generated_at": "2026-12-17T18:52:50.607138+00:00",
   "videos": [
     {
       "video_id": "BGB3Nsg2PQQ",
@@ -48,6 +48,11 @@
     }
   ],
   "narration": [
+    {
+      "timestamp": "2026-12-17T18:48:58.726274+00:00",
+      "text": "Going with Psychology & Human Behavior (Shorts) as a Short -- score 0.50, roughly middle of the pack.",
+      "niche_id": "psychology_tips_shorts"
+    },
     {
       "timestamp": "2026-12-16T06:53:09.872922+00:00",
       "text": "Going with Space & Astronomy Facts (Shorts) as a Short -- score 0.50, roughly middle of the pack.",
@@ -167,11 +172,6 @@
       "timestamp": "2026-10-29T19:24:21.865792+00:00",
       "text": "Trying Space & Astronomy Facts as a standard video this run -- giving it a look regardless of past performance, just to keep the data fresh and make sure nothing gets written off too early.",
       "niche_id": "space_facts"
-    },
-    {
-      "timestamp": "2026-10-27T19:11:54.644963+00:00",
-      "text": "Going with History Mysteries (Shorts) as a Short -- score 0.50, roughly middle of the pack.",
-      "niche_id": "history_mysteries_shorts"
     }
   ],
   "niche_summary": [
